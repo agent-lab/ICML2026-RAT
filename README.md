@@ -204,10 +204,13 @@ Training logs are written to `logs/` and include:
 If you find this code useful, please cite our paper:
 
 ```bibtex
-@inproceedings{rat2026,
-  title     = {Randomized Advantage Transformation ({RAT}): Computing Natural Policy Gradients via Direct Backpropagation},
-  booktitle = {Proceedings of the 43rd International Conference on Machine Learning ({ICML})},
-  year      = {2026},
+@inproceedings{
+sun2026randomized,
+title={Randomized Advantage Transformation ({RAT}): Computing Natural Policy Gradients via Direct Backpropagation},
+author={Mingfei Sun},
+booktitle={Forty-third International Conference on Machine Learning},
+year={2026},
+url={https://openreview.net/forum?id=oVtiySvpXz}
 }
 ```
 > This work was supported in part by the Engineering and Physical Sciences Research 
