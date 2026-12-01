@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the following paper."
+title: "Randomized Advantage Transformation (RAT)"
+authors:
+  - family-names: Sun
+    given-names: Mingfei
+type: software
+preferred-citation:
+  type: conference-paper
+  title: "Randomized Advantage Transformation (RAT): Computing Natural Policy Gradients via Direct Backpropagation"
+  authors:
+    - family-names: Sun
+      given-names: Mingfei
+  collection-title: "Forty-third International Conference on Machine Learning"
+  year: 2026
+  url: "https://openreview.net/forum?id=oVtiySvpXz"
